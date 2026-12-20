@@ -2,11 +2,74 @@
   "lista": [
     {
       "tipo": "Artigo",
+      "titulo": "Populism, security, and resource extraction: Evidence from Latin America",
+      "autores": "Thales Carvalho, Daniel Wajner",
+      "revista": "International Interactions",
+      "ano": "2026",
+      "doi": "10.1080/03050629.2026.2759297"
+    },
+    {
+      "tipo": "Artigo",
+      "titulo": "The Division of Labor and the Creation of Overlapping Security Institutions: Evidence from South America",
+      "autores": "Thales Carvalho, Rafael Villa",
+      "revista": "Global Studies Quarterly",
+      "ano": "2026",
+      "doi": "https://doi.org/10.1093/isagsq/ksag114"
+    },
+    {
+      "titulo": "Remaking the State from within: presidential control through bureaucratic redesign in Brazil’s Foreign Ministry",
+      "tipo": "Artigo",
+      "autores": "Vinicius Santos",
+      "revista": "Revista de Administração Pública",
+      "ano": "2026",
+      "doi": "https://doi.org/10.1590/0034-761220250158x "
+    },
+    {
+      "tipo": "Artigo",
+      "titulo": "senatebR: Collecting Data from the Brazilian Federal Senate",
+      "autores": "Vinicius Santos",
+      "revista": "Revista Dados",
+      "ano": "2026",
+      "doi": "https://doi.org/10.1590/dados.2026.69.1.005 "
+    },
+    {
+      "tipo": "Artigo",
       "titulo": "International Security Governance in Latin America: A Historical Assessment.",
       "autores": "Thales Carvalho, David Mares",
       "revista": "Oxford Research Encyclopedia of International Studies",
       "ano": "2025",
       "doi": "https://doi.org/10.1093/acrefore/9780190846626.013.884"
+    },
+    {
+      "tipo": "Artigo",
+      "titulo": "Before the Alarm Sounds: How Parliaments Manage Silence, Salience, and Control in Foreign Affairs",
+      "autores": "Vinicius Santos",
+      "revista": "Revista Brasileira de Política Internacional",
+      "ano": "2025",
+      "doi": "https://doi.org/10.1590/0034-7329202500112"
+    },
+    {
+      "tipo": "Artigo",
+      "titulo": "Peeking Behind the Arches: An Examination of Diplomats’ Party Affiliations and Candidacies in Brazil",
+      "autores": "Vinicius Santos",
+      "revista": "Contexto Internacional",
+      "ano": "2025",
+      "doi": "https://doi.org/10.1590/S0102-8529.20254701e20230020"
+    },
+    {
+      "tipo": "Artigo",
+      "titulo": "Navigating turf wars: disruptions in the politics of bureaucracy in Brazil",
+      "autores": "Vinicius Santos",
+      "revista": "Revista Brasileira de Ciência Política",
+      "ano": "2024",
+      "doi": "https://doi.org/10.1590/0103-3352.2024.43.275476 "
+    },
+    {
+      "tipo": "Artigo",
+      "titulo": "Do Palácio dos Arcos às Salas de Comissão: como o Senado agenda, informa e fiscaliza a Política Externa Brasileira",
+      "autores": "Vinicius Santos",
+      "revista": "Carta Internacional",
+      "ano": "2025"
     },
     {
       "tipo": "Artigo",
@@ -34,45 +97,6 @@
     },
     {
       "tipo": "Artigo",
-      "titulo": "‘Mind the Gap’: Assessing Differences between Brazilian and Mainstream IR Journals in Methodological Approaches",
-      "autores": "Thales Carvalho, João Paulo Nicolini Gabriel, Dawisson Belém Lopes",
-      "revista": "Contexto Internacional",
-      "ano": "2021",
-      "doi": "https://doi.org/10.1590/S0102-8529.2019430300002 "
-    },
-    {
-      "tipo": "Artigo",
-      "titulo": "Before the Alarm Sounds: How Parliaments Manage Silence, Salience, and Control in Foreign Affairs",
-      "autores": "Vinicius Santos",
-      "revista": "Revista Brasileira de Política Internacional",
-      "ano": "2025",
-      "doi": "https://doi.org/10.1590/0034-7329202500112"
-    },
-    {
-      "tipo": "Artigo",
-      "titulo": "Peeking Behind the Arches: An Examination of Diplomats’ Party Affiliations and Candidacies in Brazil",
-      "autores": "Vinicius Santos",
-      "revista": "Contexto Internacional",
-      "ano": "2025",
-      "doi": "https://doi.org/10.1590/S0102-8529.20254701e20230020"
-    },
-    {
-      "tipo": "Artigo",
-      "titulo": "Do Palácio dos Arcos às Salas de Comissão: como o Senado agenda, informa e fiscaliza a Política Externa Brasileira",
-      "autores": "Vinicius Santos",
-      "revista": "Carta Internacional",
-      "ano": "2025"
-    },
-    {
-      "tipo": "Artigo",
-      "titulo": "Navigating turf wars: disruptions in the politics of bureaucracy in Brazil",
-      "autores": "Vinicius Santos",
-      "revista": "Revista Brasileira de Ciência Política",
-      "ano": "2024",
-      "doi": "https://doi.org/10.1590/0103-3352.2024.43.275476 "
-    },
-    {
-      "tipo": "Artigo",
       "titulo": "Confirmação: o lugar do Senado Federal na política externa brasileira da Nova República",
       "autores": "Vinicius Santos",
       "revista": "Revista Dados",
@@ -81,27 +105,19 @@
     },
     {
       "tipo": "Artigo",
+      "titulo": "‘Mind the Gap’: Assessing Differences between Brazilian and Mainstream IR Journals in Methodological Approaches",
+      "autores": "Thales Carvalho, João Paulo Nicolini Gabriel, Dawisson Belém Lopes",
+      "revista": "Contexto Internacional",
+      "ano": "2021",
+      "doi": "https://doi.org/10.1590/S0102-8529.2019430300002 "
+    },
+    {
+      "tipo": "Artigo",
       "titulo": "Inside the Fog: Assessing Foreign Policy Expertise in the Brazilian Federal Senate",
       "autores": "Vinicius Santos",
       "revista": "Revista Dados",
       "ano": "2025",
       "doi": "https://doi.org/10.1590/dados.2025.68.3.383"
-    },
-    {
-      "tipo": "Artigo",
-      "titulo": "senatebR: Collecting Data from the Brazilian Federal Senate",
-      "autores": "Vinicius Santos",
-      "revista": "Revista Dados",
-      "ano": "2026",
-      "doi": "https://doi.org/10.1590/dados.2026.69.1.005 "
-    },
-    {
-      "titulo": "Remaking the State from within: presidential control through bureaucratic redesign in Brazil’s Foreign Ministry",
-      "tipo": "Artigo",
-      "autores": "Vinicius Santos",
-      "revista": "Revista de Administração Pública",
-      "ano": "2026",
-      "doi": "https://doi.org/10.1590/0034-761220250158x "
     }
   ]
 }
