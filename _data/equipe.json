@@ -43,9 +43,19 @@
           "foto": "/assets/img/captura-de-tela-2026-07-11-111018.png"
         },
         {
-          "nome": "Thaísa Viana",
-          "cargo": "Doutoranda",
-          "foto": "/assets/img/captura-de-tela-2026-07-11-111156.png"
+          "nome": "Jacque Mário Almeida Ié",
+          "foto": "/assets/img/whatsapp-image-2026-12-21-at-16.11.59.jpeg",
+          "cargo": "Doutorado"
+        },
+        {
+          "nome": "João Lucas Nogueira",
+          "cargo": "Mestrando",
+          "foto": "/assets/img/fotojoaolucas.jpeg"
+        },
+        {
+          "nome": "Marina Araujo ",
+          "foto": "/assets/img/whatsapp-image-2026-12-21-at-16.43.01.jpeg",
+          "cargo": "Mestranda"
         },
         {
           "nome": "Stephanie Braun Clemente",
@@ -53,14 +63,14 @@
           "foto": "/assets/img/captura-de-tela-2026-07-11-111212.png"
         },
         {
+          "nome": "Thaísa Viana",
+          "cargo": "Doutoranda",
+          "foto": "/assets/img/captura-de-tela-2026-07-11-111156.png"
+        },
+        {
           "nome": "Thayane Queiroz",
           "cargo": "Doutoranda",
           "foto": "/assets/img/fotothayane.jpeg"
-        },
-        {
-          "nome": "João Lucas Nogueira",
-          "cargo": "Mestrando",
-          "foto": "/assets/img/fotojoaolucas.jpeg"
         }
       ]
     },
